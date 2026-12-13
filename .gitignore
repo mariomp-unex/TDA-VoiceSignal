@@ -1,0 +1,12 @@
+*.wav
+*.csv
+*.rds
+*.RData
+.Rhistory
+.Renviron
+data/
+.Rproj.user
+.RData
+.httr-oauth
+.DS_Store
+.quarto
